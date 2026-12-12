@@ -12,6 +12,8 @@ namespace Project_Tracker_App
         {
             Console.Title = "Task & Project Tracker System";
 
+            
+
             bool running = true;
 
             while (running)
@@ -24,15 +26,13 @@ namespace Project_Tracker_App
                 Console.WriteLine("   TASK & PROJECT TRACKER");
                 Console.WriteLine("================================");
                 Console.ResetColor();
-                Console.WriteLine("1. Create Task");
+                Console.WriteLine("1. Create New Task");
                 Console.WriteLine("2. Update Task Status");
+                Console.WriteLine("3. Sort Tasks by ID");
                 Console.WriteLine("4. Sort Tasks by Deadline");
-                Console.WriteLine("5. Sort Tasks by Priority");
-                Console.WriteLine("6. Export Report");
-                Console.WriteLine("3. Search Task");
-                Console.WriteLine("4. View All Tasks");
-                Console.WriteLine("8. View Activity Logs");
-                Console.WriteLine("5. Exit");
+                Console.WriteLine("5. Export Report");
+                Console.WriteLine("6. View All Tasks");
+                Console.WriteLine("7. Exit");
                 Console.WriteLine("================================");
 
                 Console.Write("Enter your Choice: ");
@@ -43,38 +43,31 @@ namespace Project_Tracker_App
                 switch (choice)
                 {
                     case "1":
-                        Console.WriteLine("Create New Task feature coming soon...");
+                        Console.WriteLine("Create New Task");
                         break;
 
                     case "2":
-                        Console.WriteLine("Update Task Status feature coming soon...");
+                        Console.WriteLine("Update Task Status");
                         break;
 
                     case "3":
-                        Console.WriteLine("Search Task feature coming soon...");
+                        Console.WriteLine("Sort Task by ID.");
                         break;
 
                     case "4":
-                        Console.WriteLine("Sort By Deadline feature coming soon...");
+                        Console.WriteLine("Sort Task By Deadline");
                         break;
 
                     case "5":
-                        Console.WriteLine("Sort By Priority feature coming soon...");
+                        Console.WriteLine("Export Report");
                         break;
 
                     case "6":
-                        Console.WriteLine("Export Report feature coming soon...");
+                        Console.WriteLine("View All Task");
                         break;
 
+               
                     case "7":
-                        Console.WriteLine("View All Tasks feature coming soon...");
-                        break;
-
-                    case "8":
-                        Console.WriteLine("View Activity Logs feature coming soon...");
-                        break;
-
-                    case "9":
                         Console.ForegroundColor = ConsoleColor.Green;
                         Console.WriteLine("Thank you for using Task Tracker!");
                         Console.ResetColor();
@@ -83,7 +76,7 @@ namespace Project_Tracker_App
 
                     default:
                         Console.ForegroundColor = ConsoleColor.Red;
-                        Console.WriteLine("Invalid choice. Please enter 1-9.");
+                        Console.WriteLine("Invalid choice. Please enter 1-7.");
                         Console.ResetColor();
                         break;
                 }
