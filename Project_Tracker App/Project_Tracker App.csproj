@@ -43,7 +43,10 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="BugTask.cs" />
+    <Compile Include="FeatureTask.cs" />
     <Compile Include="IIdentifiable.cs" />
+    <Compile Include="TaskItem.cs" />
     <Compile Include="TaskNova.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="TaskOptions.cs" />
