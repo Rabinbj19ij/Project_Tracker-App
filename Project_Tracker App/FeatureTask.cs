@@ -6,16 +6,26 @@ using System.Threading.Tasks;
 
 namespace Project_Tracker_App
 {
-    // This is for normal work, like adding something new.
-    // It gets all the details from TaskItem.
+
+    // This class represents a task for adding or improving a feature.
     public class FeatureTask : TaskItem
     {
-        public FeatureTask() { }
+        // Empty constructor used when loading task information.
+        public FeatureTask()
+        {
+        }
 
-        // Pass the details up to TaskItem
-        public FeatureTask(int id, string title, string assignee, DateTime dueDate, Priority priority)
-            : base(id, title, assignee, dueDate, priority) { }
+        // Creates a feature task and passes its details to TaskItem.
+        public FeatureTask(int id, string title, string description,
+                           string assignee, DateTime dueDate, Priority priority)
+            : base(id, title, description, assignee, dueDate, priority)
+        {
+        }
 
-        public override string TypeName { get { return "Feature"; } }
+        // Returns the task type as Feature.
+        public override string TypeName
+        {
+            get { return "Feature"; }
+        }
     }
 }

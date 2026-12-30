@@ -6,11 +6,11 @@ using System.Threading.Tasks;
 
 namespace Project_Tracker_App
 {
-     // Every task must have an ID
+    // This interface ensures that every task has an ID.
     public interface IIdentifiable
     {
-            
-        int Id { get; set; }
+        // Other classes can read the task ID but cannot change it through this interface.
+        int Id { get; }
     }
 
    
