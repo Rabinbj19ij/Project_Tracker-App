@@ -53,6 +53,7 @@
     <Compile Include="Models\TaskItem.cs" />
     <Compile Include="Logging\TaskLogger.cs" />
     <Compile Include="Persistence\JsonTaskRepository.cs" />
+    <Compile Include="Services\TaskValidator.cs" />
     <Compile Include="TaskNova.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Models\TaskOptions.cs" />
