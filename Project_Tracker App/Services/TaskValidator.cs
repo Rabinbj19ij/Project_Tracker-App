@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Project_Tracker_App
+namespace Project_Tracker_App.Services
 {
     // Check task details
     public static class TaskValidator

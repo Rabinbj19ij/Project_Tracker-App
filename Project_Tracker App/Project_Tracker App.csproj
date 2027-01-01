@@ -52,6 +52,8 @@
     <Compile Include="Models\IIdentifiable.cs" />
     <Compile Include="Models\TaskItem.cs" />
     <Compile Include="Logging\TaskLogger.cs" />
+    <Compile Include="Sorting\SortStrategies.cs" />
+    <Compile Include="Services\TaskServices.cs" />
     <Compile Include="Persistence\JsonTaskRepository.cs" />
     <Compile Include="Services\TaskValidator.cs" />
     <Compile Include="TaskNova.cs" />
@@ -65,5 +67,6 @@
   <ItemGroup>
     <Compile Include="Persistence\ITaskRepository.cs" />
   </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
