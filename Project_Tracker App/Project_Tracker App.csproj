@@ -52,6 +52,8 @@
     <Compile Include="Models\IIdentifiable.cs" />
     <Compile Include="Models\TaskItem.cs" />
     <Compile Include="Logging\TaskLogger.cs" />
+    <Compile Include="Report\TextReportExporter.cs" />
+    <Compile Include="Report\IReportExporter.cs" />
     <Compile Include="Sorting\SortStrategies.cs" />
     <Compile Include="Services\TaskServices.cs" />
     <Compile Include="Persistence\JsonTaskRepository.cs" />
